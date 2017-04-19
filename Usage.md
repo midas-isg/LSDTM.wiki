@@ -65,6 +65,7 @@ This flag indicates that the Synthetic Population ID is a state name
 Example:
 `lsdtm.sh -p Texas -s`
 
+## Other Flags ##
 #### -h, --help
 This flag is used to display usage information for lsdtm.sh
 
