@@ -40,7 +40,7 @@ This flag indicates that the immediate next argument is the directory to generat
 Example:
 `lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output`
 
-## Synthia-Derived Population Flags ##
+### Synthia-Derived Population Flags ###
 #### -f, --fips
 This flag indicates that the Synthetic Population ID is a FIPS code
 
