@@ -1,4 +1,4 @@
-## Usage
+# Usage
 > The following is taken from `lsdtm.sh -h`
     
     usage: lsdtm.sh [[[-p Synthetic Population ID] [-f|-c|-C|-s] [-o Output Directory]] | [-h Help]]
