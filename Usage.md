@@ -29,21 +29,41 @@
 ### -p, --population
 This flag indicates that the immediate next argument is the Synthetic Population ID
 
+Example:
+`lsdtm.sh -p spew_1.2.0_mng`
+
 ### -f, --fips
 This flag indicates that the Synthetic Population ID is a FIPS code
+
+Example:
+`lsdtm.sh -p 42003 -f`
 
 ### -c, --city
 This flag indicates that the Synthetic Population ID is a city name
 
+Example:
+`lsdtm.sh -p "Pittsburgh PA" -c`
+
 ### -C, --county
 This flag indicates that the Synthetic Population ID is a county name
+
+Example:
+`lsdtm.sh -C -p "Washington County, PA"`
 
 ### -s, --state
 This flag indicates that the Synthetic Population ID is a state name
 
+Example:
+`lsdtm.sh -p Texas -s`
+
 ### -o, --output_directory
 This flag indicates that the immediate next argument is the directory to generate output
+
+Example:
+`lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output`
 
 ### -h, --help
 This flag is used to display usage information for lsdtm.sh
 
+Example:
+`lsdtm.sh -h`
