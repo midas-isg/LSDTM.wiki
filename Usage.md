@@ -42,7 +42,7 @@ Example:
 This flag indicates that the Synthetic Population ID is a city name
 
 Example:
-`lsdtm.sh -p "Pittsburgh PA" -c`
+`lsdtm.sh -c -p "Pittsburgh PA"`
 
 ### -C, --county
 This flag indicates that the Synthetic Population ID is a county name
