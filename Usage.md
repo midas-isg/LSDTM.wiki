@@ -1,0 +1,41 @@
+## Usage
+>
+    usage: lsdtm.sh [[[-p Synthetic Population ID] [-f|-c|-C|-s] [-o Output Directory]] | [-h Help]]
+    
+    This script will call a PSC PBS request to run FRED on the provided Synthetic Population ID.
+    -p, --population
+        Synthetic Population ID
+    -f, --fips
+        Override to use FIPS code as Synthetic Population ID
+    -c, --city
+        Override to use city name as Synthetic Population ID
+    -C, --county
+        Override to use county name as Synthetic Population ID
+    -s, --state
+        Override to use state name as Synthetic Population ID
+    -o, --output_directory
+        Directory where the output will be generated
+    -h, --help
+        Display this help information
+
+### -p, --population
+This flag indicates that the immediate next argument is the Synthetic Population ID
+
+### -f, --fips
+This flag indicates that the Synthetic Population ID is a FIPS code
+
+### -c, --city
+This flag indicates that the Synthetic Population ID is a city name
+
+### -C, --county
+This flag indicates that the Synthetic Population ID is a county name
+
+### -s, --state
+This flag indicates that the Synthetic Population ID is a state name
+
+### -o, --output_directory
+This flag indicates that the immediate next argument is the directory to generate output
+
+### -h, --help
+This flag is used to display usage information for lsdtm.sh
+
