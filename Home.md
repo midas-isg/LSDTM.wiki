@@ -2,7 +2,7 @@
 ## Location-Specific Disease Transmission Models -related scripts ##
 
 ### About ###
-LSDTM is a collection of scripts for running the MIDAS-ISG version of the Public Health Dynamics Laboratory branch of FRED on a computing cluster through Portable Batch System (PBS).
+LSDTM is a collection of scripts for running the MIDAS-ISG version of the Public Health Dynamics Laboratory branch of FRED on a computing cluster through Portable Batch System (PBS). Currently, only Synthia-formatted synthetic populations are supported.
 
 ### How to Run LSDTM ###
 1.  Clone or download LSDTM project
