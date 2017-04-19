@@ -3,18 +3,25 @@
     usage: lsdtm.sh [[[-p Synthetic Population ID] [-f|-c|-C|-s] [-o Output Directory]] | [-h Help]]
     
     This script will call a PSC PBS request to run FRED on the provided Synthetic Population ID.
+    
     -p, --population
         Synthetic Population ID
+    
     -f, --fips
         Override to use FIPS code as Synthetic Population ID
+    
     -c, --city
         Override to use city name as Synthetic Population ID
+    
     -C, --county
         Override to use county name as Synthetic Population ID
+    
     -s, --state
         Override to use state name as Synthetic Population ID
+    
     -o, --output_directory
         Directory where the output will be generated
+    
     -h, --help
         Display this help information
 
