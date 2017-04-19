@@ -1,5 +1,6 @@
 ## Usage
->
+> The following is taken from `lsdtm.sh -h`
+    
     usage: lsdtm.sh [[[-p Synthetic Population ID] [-f|-c|-C|-s] [-o Output Directory]] | [-h Help]]
     
     This script will call a PSC PBS request to run FRED on the provided Synthetic Population ID.
