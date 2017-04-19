@@ -33,12 +33,6 @@ This flag indicates that the immediate next argument is the Synthetic Population
 Example:
 `lsdtm.sh -p spew_1.2.0_mng`
 
-## Optional Flags ##
-#### -o, --output_directory
-This flag indicates that the immediate next argument is the directory to generate output
-
-Example:
-`lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output`
 
 ### US-Only Population Flags ###
 #### -f, --fips
@@ -64,6 +58,13 @@ This flag indicates that the Synthetic Population ID is a state name
 
 Example:
 `lsdtm.sh -p Texas -s`
+
+## Optional Flags ##
+#### -o, --output_directory
+This flag indicates that the immediate next argument is the directory to generate output
+
+Example:
+`lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output`
 
 ## Other Flags ##
 #### -h, --help
