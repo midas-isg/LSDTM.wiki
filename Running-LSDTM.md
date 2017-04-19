@@ -34,7 +34,7 @@ Example:
 `lsdtm.sh -p spew_1.2.0_mng`
 
 
-### US-Only Population Flags ###
+### US-Only Flags ###
 #### -f, --fips
 This flag indicates that the Synthetic Population ID is a FIPS code
 
