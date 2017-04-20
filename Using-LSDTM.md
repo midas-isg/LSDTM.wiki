@@ -48,7 +48,7 @@ This flag is used to display usage information for lsdtm.sh
 
 Example:
 `lsdtm.sh -h`
-> The following is taken from running `lsdtm.sh -h`
+> The following is quoted from running `lsdtm.sh -h`
     
     usage: lsdtm.sh [[[-p Synthetic Population ID] [-f|-c|-C|-s] [-o Output Directory]] | [-h Help]]
     
