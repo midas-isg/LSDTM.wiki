@@ -6,7 +6,7 @@ The LSDTM project is a collection of scripts (named after the primary script, ls
 
 ### LSDTM Dependencies ###
 Ensure fred/fred-phdl2.12.0-isg1.0 and fred_populations/spew2synthia-1.2.0 modules are available in working environment. 
-    * Run `module avail` on command-line prompt to see a list of available modules
+* Run `module avail` on command-line prompt to see a list of available modules
 
 ### How to Load LSDTM ###
 1.  Clone or download LSDTM project
