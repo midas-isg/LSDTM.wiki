@@ -74,3 +74,5 @@ Example:
     
     -h, --help
         Display this help information
+
+# Examples
