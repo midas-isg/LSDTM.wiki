@@ -4,8 +4,8 @@ LSDTM is a workflow for running location-specific disease transmission models on
 At the time of this writing, the LSDTM workflow supports [Synthia-formatted synthetic populations](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats), and the [FRED](https://github.com/midas-isg/FRED/tree/SPEW-compatible) disease transmission model.  We plan to support the [PHIL](https://github.com/linktophil) in the near future.
 
 ## Executing the Workflow on Olympus
-_Pre-requisite_:
-To use the LSDTM workflow you must have an account on the Olympus Supercomputer.  To request an account, visit the following link: [Olympus Account Request](http://www.epimodels.org/drupal/?q=node/480).
+_Pre-requisite:
+To use the LSDTM workflow you must have an account on the Olympus Supercomputer.  To request an account, visit the following link: [Olympus Account Request](http://www.epimodels.org/drupal/?q=node/480)._
 
 1. [Log into Olympus](#login)
 1. Select a synthetic population
