@@ -2,7 +2,7 @@
 Ensure that fred/fred-phdl2.12.0-isg1.0 and fred_populations/spew2synthia-1.2.0 modules are available in the working environment. 
 * Run `module avail` on the command-line prompt to see a list of available modules
 
-### How to Load LSDTM ###
+### How to Install and Run LSDTM ###
 1.  Clone or download LSDTM project
 2.  Determine population ID ('spew_1.2.0_mng' is the population ID for Mongolia in [Synthia-formatted SPEW v1.2.0](https://github.com/midas-isg/data-format-repository/wiki))
     * Visit [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows) for more assistance
