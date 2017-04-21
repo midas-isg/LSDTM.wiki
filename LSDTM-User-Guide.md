@@ -22,7 +22,7 @@ Log into Olympus by issuing the following command: `ssh -l <username> login.olym
 Please refer to [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows) for more assistance
 
 ### Select a disease transmission model
-(Possibly a placeholder if we can only run FRED for now, but PHIL support should be coming very shortly.)
+
 
 ### Run LSDTM
 Instructions on how to run LSTDM
