@@ -5,7 +5,7 @@
 #### -p, --population
 This flag indicates that the immediate next argument is the Synthetic Population ID
 
-[Example]():
+[Example](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#using--p-flag):
 `lsdtm.sh -p spew_1.2.0_mng`
 
 
@@ -77,7 +77,7 @@ Example:
 
 # Examples
 ## Using -p flag
-1. A user wishes to run `LSDTM` on Mongolia and write to the current directory
+A user wishes to run `LSDTM` on Mongolia and write to the current directory
     1. The user [looks up the Spew 1.2.0 version of Mongolia on the Digital Commons Olympus Workflows page](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows)
     2. The user enters `[path]/LSDTM/lsdtm.sh -p spew_1.2.0_mng` on the command-line
     3. A message is returned indicating the job ID; in this case `557925.pbs.olympus.psc.edu`
@@ -86,5 +86,21 @@ Example:
         * `fred_spew2synthia.o557925`
         * `params`
         * `OUT/out1.txt`
-## Using flag
-2. 
+
+## Using -o flag
+    1. The user [looks up the Spew 1.2.0 version of Mongolia on the Digital Commons Olympus Workflows page](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows)
+    2. The user enters `[path]/LSDTM/lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output` on the command-line
+    3. A message is returned indicating the job ID; in this case `557926.pbs.olympus.psc.edu`
+    4. If the job has finished successfully the user should see the following output generated in `fred_output/india_output`:
+        * `fred_spew2synthia.e557926`
+        * `fred_spew2synthia.o557926`
+        * `params`
+        * `OUT/out1.txt`
+
+## Using -f flag
+
+## Using -c flag
+
+## Using -C flag
+
+## Using -s flag
