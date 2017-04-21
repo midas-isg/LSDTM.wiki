@@ -7,7 +7,7 @@
 * [LSDTM Dependencies](https://github.com/midas-isg/LSDTM/wiki/Installing-LSDTM#lsdtm-dependencies)
 * [How to Install and Run LSDTM](https://github.com/midas-isg/LSDTM/wiki/Installing-LSDTM#how-to-install-and-run-lsdtm)
 
-[Using LSDTM](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM)
+[LSDTM Script Parameter Reference](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM)
 * [Usage](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#usage)
 * [Required Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#required-flags)
 * [Optional Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#optional-flags)
