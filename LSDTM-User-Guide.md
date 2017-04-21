@@ -44,7 +44,7 @@ The following populations are available for the LSTDM workflow:
 1. Mexico
 
 ## License
-LSTDM is released under the _insert license_ license.
+LSTDM is released under the _[Apache 2.0](https://raw.githubusercontent.com/midas-isg/LSDTM/master/LICENSE)_ license.
 
 ## Contact
 
