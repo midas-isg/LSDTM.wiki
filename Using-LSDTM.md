@@ -99,9 +99,41 @@ A user wishes to run `LSDTM` on India and write to `fred_output/india_output`
     * `OUT/out1.txt`
 
 ## Using -f flag
+A user wishes to run `LSDTM` on FIPS code 42003 and write output to the current directory
+1. The user enters `[path]/LSDTM/lsdtm.sh -p 42003 -f` on the command-line
+2. A message is returned indicating the job ID; in this case `557927.pbs.olympus.psc.edu`
+3. If the job has finished successfully the user should see the following output generated in the current directory:
+    * `fred_spew2synthia.e557927`
+    * `fred_spew2synthia.o557927`
+    * `params`
+    * `OUT/out1.txt`
 
 ## Using -c flag
+A user wishes to run `LSDTM` on the city, "Pittsburgh PA", and write output to the current directory
+1. The user enters `[path]/LSDTM/lsdtm.sh -c -p "Pittsburgh PA"` on the command-line
+2. A message is returned indicating the job ID; in this case `557928.pbs.olympus.psc.edu`
+3. If the job has finished successfully the user should see the following output generated in the current directory:
+    * `fred_spew2synthia.e557928`
+    * `fred_spew2synthia.o557928`
+    * `params`
+    * `OUT/out1.txt`
 
 ## Using -C flag
+A user wishes to run `LSDTM` on the county, "Washington County, PA", and write output to the current directory
+1. The user enters `[path]/LSDTM/lsdtm.sh -C -p "Washington County, PA"` on the command-line
+2. A message is returned indicating the job ID; in this case `557929.pbs.olympus.psc.edu`
+3. If the job has finished successfully the user should see the following output generated in the current directory:
+    * `fred_spew2synthia.e557929`
+    * `fred_spew2synthia.o557929`
+    * `params`
+    * `OUT/out1.txt`
 
 ## Using -s flag
+A user wishes to run `LSDTM` on the state, "Texas", and write output to the current directory
+1. The user enters `[path]/LSDTM/lsdtm.sh -p Texas -s"` on the command-line
+2. A message is returned indicating the job ID; in this case `557930.pbs.olympus.psc.edu`
+3. If the job has finished successfully the user should see the following output generated in the current directory:
+    * `fred_spew2synthia.e557930`
+    * `fred_spew2synthia.o557930`
+    * `params`
+    * `OUT/out1.txt`
