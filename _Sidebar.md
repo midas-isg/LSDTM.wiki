@@ -1,5 +1,5 @@
 [Home](https://github.com/midas-isg/LSDTM/wiki)
-
+[User Guide](LSDTM-User-Guide)
 [Installing LSDTM](https://github.com/midas-isg/LSDTM/wiki/Installing-LSDTM)
 * [LSDTM Dependencies](https://github.com/midas-isg/LSDTM/wiki/Installing-LSDTM#lsdtm-dependencies)
 * [How to Install and Run LSDTM](https://github.com/midas-isg/LSDTM/wiki/Installing-LSDTM#how-to-install-and-run-lsdtm)
