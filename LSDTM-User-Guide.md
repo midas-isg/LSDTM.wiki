@@ -37,11 +37,7 @@ Instructions on how to check on the status of a job
 ### View the results of the disease transmission model
 Instructions on how to view the results of the disease transmission model
 
-## Appendix A: Available Populations
-The following populations are available for the LSTDM workflow:
-1. USA
-1. Brazil
-1. Mexico
+## [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
 
 ## License
 LSTDM is released under the _[Apache 2.0](https://raw.githubusercontent.com/midas-isg/LSDTM/master/LICENSE)_ license.
