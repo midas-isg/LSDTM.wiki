@@ -1,5 +1,12 @@
 [Home](https://github.com/midas-isg/LSDTM/wiki)
 
 [Installing LSDTM](https://github.com/midas-isg/LSDTM/wiki/Installing-LSDTM)
-
+* [LSDTM Dependencies](https://github.com/midas-isg/LSDTM/wiki/Installing-LSDTM#lsdtm-dependencies)
+* [How to Load LSDTM](https://github.com/midas-isg/LSDTM/wiki/Installing-LSDTM#how-to-load-lsdtm)
 [Using LSDTM](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM)
+* [Usage](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#usage)
+* [Required Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#required-flags)
+* [Optional Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#optional-flags)
+*   *[US-Only Convenience Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#us-only-convenience-flags)
+* [Other Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#other-flags)
+[Examples](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#examples)
