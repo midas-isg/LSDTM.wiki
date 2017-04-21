@@ -5,7 +5,7 @@
 #### -p, --population
 This flag indicates that the immediate next argument is the Synthetic Population ID
 
-Example:
+[Example]():
 `lsdtm.sh -p spew_1.2.0_mng`
 
 
@@ -13,32 +13,32 @@ Example:
 #### -o, --output_directory
 This flag indicates that the immediate next argument is the directory where output will be generated
 
-Example:
+[Example]():
 `lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output`
 
 ### (US-Only) Convenience Flags ###
 #### -f, --fips
 This flag indicates that the Synthetic Population ID is a FIPS code
 
-Example:
+[Example]():
 `lsdtm.sh -p 42003 -f`
 
 #### -c, --city
 This flag indicates that the Synthetic Population ID is a city name
 
-Example:
+[Example]():
 `lsdtm.sh -c -p "Pittsburgh PA"`
 
 #### -C, --county
 This flag indicates that the Synthetic Population ID is a county name
 
-Example:
+[Example]():
 `lsdtm.sh -C -p "Washington County, PA"`
 
 #### -s, --state
 This flag indicates that the Synthetic Population ID is a state name
 
-Example:
+[Example]():
 `lsdtm.sh -p Texas -s`
 
 
@@ -76,14 +76,15 @@ Example:
         Display this help information
 
 # Examples
+## Using -p flag
 1. A user wishes to run `LSDTM` on Mongolia and write to the current directory
     1. The user [looks up the Spew 1.2.0 version of Mongolia on the Digital Commons Olympus Workflows page](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows)
     2. The user enters `[path]/LSDTM/lsdtm.sh -p spew_1.2.0_mng` on the command-line
-    3. A message is returned indicating the job ID such as `557925.pbs.olympus.psc.edu`
+    3. A message is returned indicating the job ID; in this case `557925.pbs.olympus.psc.edu`
     4. If the job has finished successfully the user should see the following output generated in the current directory:
         * `fred_spew2synthia.e557925`
         * `fred_spew2synthia.o557925`
         * `params`
         * `OUT/out1.txt`
-
+## Using flag
 2. 
