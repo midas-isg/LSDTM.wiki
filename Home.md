@@ -1,3 +1,7 @@
+# Contents #
+
+[LSDTM User Guide](https://github.com/midas-isg/LSDTM/wiki/Installing-LSDTM)
+
 # LSDTM #
 ## Location-Specific Disease Transmission Models -related scripts ##
 
