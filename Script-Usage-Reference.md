@@ -5,7 +5,7 @@
 #### -p, --population
 This flag indicates that the immediate next argument is the Synthetic Population ID
 
-[Example](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#using--p-flag):
+[Example](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#using--p-flag):
 `lsdtm.sh -p spew_1.2.0_mng`
 
 
@@ -13,32 +13,32 @@ This flag indicates that the immediate next argument is the Synthetic Population
 #### -o, --output_directory
 This flag indicates that the immediate next argument is the directory where output will be generated
 
-[Example](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#using--o-flag):
+[Example](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#using--o-flag):
 `lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output`
 
 ### (US-Only) Convenience Flags ###
 #### -f, --fips
 This flag indicates that the Synthetic Population ID is a FIPS code
 
-[Example](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#using--f-flag):
+[Example](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#using--f-flag):
 `lsdtm.sh -p 42003 -f`
 
 #### -c, --city
 This flag indicates that the Synthetic Population ID is a city name
 
-[Example](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#using--c-flag):
+[Example](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#using--c-flag):
 `lsdtm.sh -c -p "Pittsburgh PA"`
 
 #### -C, --county
 This flag indicates that the Synthetic Population ID is a county name
 
-[Example](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#using--c-flag-1):
+[Example](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#using--c-flag-1):
 `lsdtm.sh -C -p "Washington County, PA"`
 
 #### -s, --state
 This flag indicates that the Synthetic Population ID is a state name
 
-[Example](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#using--s-flag):
+[Example](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#using--s-flag):
 `lsdtm.sh -p Texas -s`
 
 
