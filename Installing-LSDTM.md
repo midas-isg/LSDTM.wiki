@@ -7,4 +7,6 @@ Ensure that fred/fred-phdl2.12.0-isg1.0 and fred_populations/spew2synthia-1.2.0 
 2.  Determine population ID ('spew_1.2.0_mng' is the population ID for Mongolia in [Synthia-formatted SPEW v1.2.0](https://github.com/midas-isg/data-format-repository/wiki))
     * Visit [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows) for more assistance
 3.  Run `[path]/LSDTM/lsdtm.sh -p <synthetic_population_ID> -o <output_directory>`
+    * <synthetic_population_ID> is the population ID obtained from step 2
+    * <output_directory> is the directory where output will be generated
     * Visit [Using-LSDTM](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM) for more details
