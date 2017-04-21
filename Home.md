@@ -2,4 +2,4 @@
 
 [LSDTM User Guide](LSDTM-User-Guide)
 
-[Script Usage Reference](Script-Usage-Reference)
+[LSDTM Script Usage Reference](Script-Usage-Reference)
