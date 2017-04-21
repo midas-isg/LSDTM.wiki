@@ -1,4 +1,4 @@
-## Wiki Contents 
+## Table of Contents 
 
 [LSDTM User Guide](LSDTM-User-Guide)
 
