@@ -1,6 +1,40 @@
-LSDTM is a shell script which runs location-specific disease transmission models on the Olympus supercomputer.
-
 ## Overview
-The LSTDM script is a workflow provided by the MIDAS Digital Commons, which runs on the Olympus supercomputer.  The workflow takes a synthetic ecosystem file for a specific location and runs a disease transmission model using the provided population.
+LSDTM is a workflow for running location-specific disease transmission models on the Olympus supercomputer.  The workflow takes a synthetic ecosystem file for a specific location as input and runs a disease transmission model using the provided population.
 
-At the time of this writing, the LSDTM workflow supports [Synthia-formatted synthetic populations](https://github.com/midas-isg/data-format-repository/wiki/4-Synthia-File-Formats), and the [FRED](https://github.com/midas-isg/FRED/tree/SPEW-compatible) disease transmission model.
+At the time of this writing, the LSDTM workflow supports [Synthia-formatted synthetic populations](https://github.com/midas-isg/data-format-repository/wiki/4-Synthia-File-Formats), and the [FRED](https://github.com/midas-isg/FRED/tree/SPEW-compatible) disease transmission model.  We plan to support the [PHIL](https://github.com/linktophil) in the near future.
+
+## Executing the Workflow on Olympus
+_Pre-requisite:
+To use the LSDTM workflow you must have an account on the Olympus Supercomputer.  To request an account, visit the following link: (put link to olympus account request page here)._
+
+1. [Log into Olympus](login)
+1. Select a synthetic population
+1. Select a disease transmission model
+1. Run LSTDM
+1. Check the status of the workflow
+1. View the results of the disease transmission model
+
+<a name="login"></a>
+### Logging into Olympus
+Log into Olympus by issuing the following command: ssh -l <username> login.olympus.psc.edu
+
+### Select a synthetic population
+Instructions on how to lookup synthetic populations go here
+
+### Select a disease transmission model
+Possibly a placeholder if we can only run FRED for now, but PHIL support should be coming very shortly.
+
+### Run LSDTM
+Instructions on how to run LSTDM
+
+Link to Usage
+
+A few basic examples on how to run the workflow on a given population 
+
+### Check the status of the workflow
+Instructions on how to check on the status of a job
+
+### View the results of the disease transmission model
+Instructions on how to view the results of the disease transmission model
+
+
