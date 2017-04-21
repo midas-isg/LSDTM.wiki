@@ -7,6 +7,6 @@
 * [Usage](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#usage)
 * [Required Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#required-flags)
 * [Optional Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#optional-flags)
-    * [US-Only Convenience Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#us-only-convenience-flags)
+    * [(US-Only) Convenience Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#us-only-convenience-flags)
 * [Other Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#other-flags)
 [Examples](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#examples)
