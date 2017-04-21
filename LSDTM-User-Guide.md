@@ -27,7 +27,7 @@ Please refer to [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-comm
 ### Run LSDTM
 Instructions on how to run LSTDM
 
-Link to Usage
+[Script Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference)
 
 A few basic examples on how to run the workflow on a given population 
 
