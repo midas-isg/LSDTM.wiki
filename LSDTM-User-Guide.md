@@ -29,7 +29,7 @@ Instructions on how to run LSTDM
 
 [Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference)
 
-A few basic examples on how to run the workflow on a given population 
+[A few examples on how to run the workflow on a given population](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples)
 
 ### Check the status of the workflow
 Instructions on how to check on the status of a job
