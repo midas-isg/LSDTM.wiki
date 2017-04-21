@@ -11,7 +11,7 @@ Example:
 
 ## Optional Flags ##
 #### -o, --output_directory
-This flag indicates that the immediate next argument is the directory to generate output
+This flag indicates that the immediate next argument is the directory where output will be generated
 
 Example:
 `lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output`
