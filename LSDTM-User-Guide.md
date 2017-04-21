@@ -16,7 +16,7 @@ To use the LSDTM workflow you must have an account on the Olympus Supercomputer.
 
 <a name="login"></a>
 ### Logging into Olympus
-Log into Olympus by issuing the following command: ssh -l <username> login.olympus.psc.edu
+Log into Olympus by issuing the following command: `ssh -l <username> login.olympus.psc.edu`
 
 ### Select a synthetic population
 Instructions on how to lookup synthetic populations go here
