@@ -1,5 +1,5 @@
 ### LSDTM Dependencies ###
-Ensure that `fred/fred-phdl2.12.0-isg1.0` and `fred_populations/spew2synthia-1.2.0` modules are available in the working environment. 
+Ensure that `fred/fred-phdl2.12.0-isg1.0` and `fred_populations/spew2synthia-1.2.0` modules are available in the working environment
 * Run `module avail` on the command-line prompt to see a list of available modules
 
 ### How to Install and Run LSDTM ###
