@@ -7,7 +7,7 @@ At the time of this writing, the LSDTM workflow supports [Synthia-formatted synt
 _Pre-requisite:
 To use the LSDTM workflow you must have an account on the Olympus Supercomputer.  To request an account, visit the following link: [Olympus Account Request](http://www.epimodels.org/drupal/?q=node/480).
 
-1. [Log into Olympus](login)
+1. [Log into Olympus](#login)
 1. Select a synthetic population
 1. Select a disease transmission model
 1. Run LSTDM
