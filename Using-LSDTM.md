@@ -76,7 +76,7 @@ Example:
         Display this help information
 
 # Examples
-1. A user wishes to run lsdtm.sh on Mongolia and write to the current directory
+1. A user wishes to run `LSDTM` on Mongolia and write to the current directory
     1. The user [looks up the Spew 1.2.0 version of Mongolia on the Digital Commons Olympus Workflows page](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows)
     2. The user enters `[path]/LSDTM/lsdtm.sh -p spew_1.2.0_mng` on the command-line
     3. A message is returned indicating the job ID such as `557925.pbs.olympus.psc.edu`
