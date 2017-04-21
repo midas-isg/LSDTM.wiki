@@ -9,10 +9,10 @@ To use the LSDTM workflow you must have an account on the Olympus Supercomputer.
 
 1. [Log into Olympus](#login)
 1. [Select a synthetic population](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#select-a-synthetic-population)
-1. [Select a disease transmission model]()
-1. [Run LSTDM]()
-1. [Check the status of the workflow]()
-1. [View the results of the disease transmission model]()
+1. [Select a disease transmission model](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#select-a-disease-transmission-model)
+1. [Run LSTDM](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#run-lsdtm)
+1. [Check the status of the workflow](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#check-the-status-of-the-workflow)
+1. [View the results of the disease transmission model](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#view-the-results-of-the-disease-transmission-model)
 
 <a name="login"></a>
 ### Logging into Olympus
