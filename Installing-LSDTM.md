@@ -4,7 +4,7 @@ Ensure that `fred/fred-phdl2.12.0-isg1.0` and `fred_populations/spew2synthia-1.2
 
 ### How to Install and Run LSDTM ###
 1.  Clone or download LSDTM project
-2.  Determine population ID ('spew_1.2.0_mng' is the population ID for Mongolia in [Synthia-formatted SPEW v1.2.0](https://github.com/midas-isg/data-format-repository/wiki))
+2.  Determine population ID (for example, 'spew_1.2.0_mng' is the population ID for Mongolia in [Synthia-formatted SPEW v1.2.0](https://github.com/midas-isg/data-format-repository/wiki))
     * Visit [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows) for more assistance
 3.  Run `[path]/LSDTM/lsdtm.sh -p <synthetic_population_ID> -o <output_directory>`
     * `<synthetic_population_ID>` is the population ID obtained from step 2
