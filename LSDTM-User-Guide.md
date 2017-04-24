@@ -25,8 +25,7 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
 Please refer to [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows) for more assistance
 
 ### Run LSDTM
-Instructions on how to run LSTDM
-#### To run the lsdtm script use
+#### To run the lsdtm script via command-line enter:
 `/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p <synthetic_population_ID> -o <output_directory>`
 * `<synthetic_population_ID>` is the ID representing the population. For a list of `SPEW 1.2.0`-supported populations, please visit [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
 * `<output_directory>` is the path to the directory where the output will be generated
