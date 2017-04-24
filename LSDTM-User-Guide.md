@@ -26,10 +26,12 @@ Please refer to [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-comm
 
 ### Run LSDTM
 Instructions on how to run LSTDM
-
-[Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference)
-
-[A few examples on how to run the workflow on a given population](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples)
+#### To run the lsdtm script use
+`/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p <synthetic_population_ID> -o <output_directory>`
+* `<synthetic_population_ID>` is the ID representing the population. For a list of `SPEW 1.2.0`-supported populations, please visit [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
+* `<output_directory>` is the path to the directory where the output will be generated
+* [Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference)
+* [A few examples on how to run the workflow on a given population](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples)
 
 ### Check the status of the workflow
 From the command-line enter `qstat | grep <username>`and look for the job ID returned from running `LSDTM`.
