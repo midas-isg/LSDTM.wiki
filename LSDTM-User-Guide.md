@@ -37,7 +37,7 @@ Please refer to [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-comm
 * If it does not appear then the job has either completed or terminated prematurely and the next step will be to [view the results](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#view-the-results-of-the-disease-transmission-model) to learn more.
 
 ### View the results of the disease transmission model
-Instructions on how to view the results of the disease transmission model
+#### To view the results of LSDTM:
 1. From the command-line `cd` into the output directory that was designated for running `LSDTM` and run `ls`
 2. Check for the existence of the files, `fred_spew2synthia.o<job ID>` (generated upon completion), and also the `OUT` directory
     * If `fred_spew2synthia.e<job ID>` also exists it could mean that `FRED` failed; run `tail fred_spew2synthia.e<job ID>` to view the last few lines of the error file.
