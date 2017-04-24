@@ -1,74 +1,74 @@
 |Population|ID|
 |----------+--|
-|fiji|spew_1.2.0_fji|
-|germany|spew_1.2.0_deu|
-|switzerland|spew_1.2.0_che|
-|netherlands|spew_1.2.0_nld|
-|france|spew_1.2.0_fra|
-|austria|spew_1.2.0_aut|
-|belarus|spew_1.2.0_blr|
-|ukraine|spew_1.2.0_ukr|
-|romania|spew_1.2.0_rou|
-|hungary|spew_1.2.0_hun|
-|slovenia|spew_1.2.0_svn|
-|spain|spew_1.2.0_esp|
-|greece|spew_1.2.0_grc|
-|portugal|spew_1.2.0_prt|
-|italy|spew_1.2.0_ita|
-|brazil|spew_1.2.0_bra|
 |argentina|spew_1.2.0_arg|
+|armenia|spew_1.2.0_arm|
+|austria|spew_1.2.0_aut|
+|bangladesh|spew_1.2.0_bgd|
+|belarus|spew_1.2.0_blr|
 |bolivia (plurinational state of)|spew_1.2.0_bol|
+|brazil|spew_1.2.0_bra|
+|burkina faso|spew_1.2.0_bfa|
+|cambodia|spew_1.2.0_khm|
+|cameroon|spew_1.2.0_cmr|
+|canada|spew_1.2.0_can|
+|chile|spew_1.2.0_chl|
+|china|spew_1.2.0_chn|
+|colombia|spew_1.2.0_col|
+|costa rica|spew_1.2.0_cri|
+|cuba|spew_1.2.0_cub|
+|dominican republic|spew_1.2.0_dom|
+|ecuador|spew_1.2.0_ecu|
+|egypt|spew_1.2.0_egy|
+|el salvador|spew_1.2.0_slv|
+|ethiopia|spew_1.2.0_eth|
+|fiji|spew_1.2.0_fji|
+|france|spew_1.2.0_fra|
+|germany|spew_1.2.0_deu|
+|ghana|spew_1.2.0_gha|
+|greece|spew_1.2.0_grc|
+|haiti|spew_1.2.0_hti|
+|hungary|spew_1.2.0_hun|
+|india|spew_1.2.0_ind|
+|indonesia|spew_1.2.0_idn|
+|iraq|spew_1.2.0_irq|
+|israel|spew_1.2.0_isr|
+|italy|spew_1.2.0_ita|
+|jamaica|spew_1.2.0_jam|
+|jordan|spew_1.2.0_jor|
+|kenya|spew_1.2.0_ken|
+|liberia|spew_1.2.0_lbr|
+|malawi|spew_1.2.0_mwi|
+|malaysia|spew_1.2.0_mys|
+|mali|spew_1.2.0_mli|
+|mexico|spew_1.2.0_mex|
+|mongolia|spew_1.2.0_mng|
+|morocco|spew_1.2.0_mar|
+|mozambique|spew_1.2.0_moz|
+|netherlands|spew_1.2.0_nld|
+|nicaragua|spew_1.2.0_nic|
+|nigeria|spew_1.2.0_nga|
+|pakistan|spew_1.2.0_pak|
+|panama|spew_1.2.0_pan|
 |paraguay|spew_1.2.0_pry|
 |peru|spew_1.2.0_per|
+|philippines|spew_1.2.0_phl|
+|portugal|spew_1.2.0_prt|
+|romania|spew_1.2.0_rou|
+|rwanda|spew_1.2.0_rwa|
+|senegal|spew_1.2.0_sen|
+|slovenia|spew_1.2.0_svn|
+|south africa|spew_1.2.0_zaf|
+|south sudan|spew_1.2.0_ssd|
+|spain|spew_1.2.0_esp|
+|sudan|spew_1.2.0_sdn|
+|switzerland|spew_1.2.0_che|
+|tanzania, united republic of|spew_1.2.0_tza|
+|thailand|spew_1.2.0_tha|
+|turkey|spew_1.2.0_tur|
+|uganda|spew_1.2.0_uga|
+|ukraine|spew_1.2.0_ukr|
+|united states of america|spew_1.2.0_usa|
 |uruguay|spew_1.2.0_ury|
 |venezuela (bolivarian republic of)|spew_1.2.0_ven|
-|chile|spew_1.2.0_chl|
-|colombia|spew_1.2.0_col|
-|ecuador|spew_1.2.0_ecu|
-|haiti|spew_1.2.0_hti|
-|jamaica|spew_1.2.0_jam|
-|dominican republic|spew_1.2.0_dom|
-|cuba|spew_1.2.0_cub|
-|panama|spew_1.2.0_pan|
-|mexico|spew_1.2.0_mex|
-|el salvador|spew_1.2.0_slv|
-|costa rica|spew_1.2.0_cri|
-|nicaragua|spew_1.2.0_nic|
-|united states of america|spew_1.2.0_usa|
-|canada|spew_1.2.0_can|
-|burkina faso|spew_1.2.0_bfa|
-|mali|spew_1.2.0_mli|
-|nigeria|spew_1.2.0_nga|
-|liberia|spew_1.2.0_lbr|
-|senegal|spew_1.2.0_sen|
-|ghana|spew_1.2.0_gha|
-|egypt|spew_1.2.0_egy|
-|sudan|spew_1.2.0_sdn|
-|morocco|spew_1.2.0_mar|
-|malawi|spew_1.2.0_mwi|
-|tanzania, united republic of|spew_1.2.0_tza|
-|ethiopia|spew_1.2.0_eth|
-|mozambique|spew_1.2.0_moz|
-|rwanda|spew_1.2.0_rwa|
-|uganda|spew_1.2.0_uga|
-|south sudan|spew_1.2.0_ssd|
-|zambia|spew_1.2.0_zmb|
-|kenya|spew_1.2.0_ken|
-|south africa|spew_1.2.0_zaf|
-|cameroon|spew_1.2.0_cmr|
-|pakistan|spew_1.2.0_pak|
-|bangladesh|spew_1.2.0_bgd|
-|india|spew_1.2.0_ind|
-|china|spew_1.2.0_chn|
-|mongolia|spew_1.2.0_mng|
-|israel|spew_1.2.0_isr|
-|turkey|spew_1.2.0_tur|
-|jordan|spew_1.2.0_jor|
-|iraq|spew_1.2.0_irq|
-|armenia|spew_1.2.0_arm|
-|thailand|spew_1.2.0_tha|
 |viet nam|spew_1.2.0_vnm|
-|cambodia|spew_1.2.0_khm|
-|malaysia|spew_1.2.0_mys|
-|philippines|spew_1.2.0_phl|
-|indonesia|spew_1.2.0_idn|
+|zambia|spew_1.2.0_zmb|
