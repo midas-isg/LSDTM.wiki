@@ -40,7 +40,7 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
 ### View the results of the disease transmission model
 #### To view the results of LSDTM:
 1. From the command-line `cd` into the output directory that was designated for running `LSDTM`
-2. Check for the existence of the files, `fred_spew2synthia.o<job ID>` (generated upon completion), and also the `OUT` directory by running `ls`
+2. Check for the existence of `fred_spew2synthia.o<job ID>` (generated upon completion) and also the `OUT` directory by running `ls`
     * If `fred_spew2synthia.e<job ID>` also exists it could mean that `FRED` failed; run `tail fred_spew2synthia.e<job ID>` to view the last few lines of the error file
 3. Enter `ls -al OUT` to check for `out1.txt` and possibly `err.txt`
     * If `out1.txt` has valid content the last few lines can be read with `tail OUT/out1.txt`
