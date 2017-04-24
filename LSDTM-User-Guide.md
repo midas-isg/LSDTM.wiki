@@ -35,16 +35,16 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
 ### Check the status of the workflow
 #### From the command-line enter `qstat | grep <username>`and look for the job ID returned from running `LSDTM`
 * If it appears it means the job is still running
-* If it does not appear then the job has either completed or terminated prematurely and the next step will be to [view the results](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#view-the-results-of-the-disease-transmission-model) to learn more.
+* If it does not appear then the job has either completed or terminated prematurely and the next step will be to [view the results](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#view-the-results-of-the-disease-transmission-model) to learn more
 
 ### View the results of the disease transmission model
 #### To view the results of LSDTM:
 1. From the command-line `cd` into the output directory that was designated for running `LSDTM`
 2. Check for the existence of the files, `fred_spew2synthia.o<job ID>` (generated upon completion), and also the `OUT` directory by running `ls`
-    * If `fred_spew2synthia.e<job ID>` also exists it could mean that `FRED` failed; run `tail fred_spew2synthia.e<job ID>` to view the last few lines of the error file.
+    * If `fred_spew2synthia.e<job ID>` also exists it could mean that `FRED` failed; run `tail fred_spew2synthia.e<job ID>` to view the last few lines of the error file
 3. Enter `ls -al OUT` to check for `out1.txt` and possibly `err.txt`
     * If `out1.txt` has valid content the last few lines can be read with `tail OUT/out1.txt`
-    * The entire `out1.txt` file can be perused by entering `less OUT/out1.txt` using the `j` and `k` keys to scroll and `q` to quit.
+    * The entire `out1.txt` file can be perused by entering `less OUT/out1.txt` using the `j` and `k` keys to scroll and `q` to quit
 
 ## [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
 
