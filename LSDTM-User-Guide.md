@@ -33,8 +33,8 @@ Instructions on how to run LSTDM
 
 ### Check the status of the workflow
 From the command-line enter `qstat | grep <username>`and look for the job ID returned from running `LSDTM`.
-    * If it appears it means the job is still running
-    * If it does not appear then the job has either completed or terminated prematurely and the next step will be to [view the results](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#view-the-results-of-the-disease-transmission-model) to learn more.
+* If it appears it means the job is still running
+* If it does not appear then the job has either completed or terminated prematurely and the next step will be to [view the results](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#view-the-results-of-the-disease-transmission-model) to learn more.
 
 ### View the results of the disease transmission model
 Instructions on how to view the results of the disease transmission model
