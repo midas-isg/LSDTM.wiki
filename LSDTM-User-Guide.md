@@ -22,7 +22,7 @@ Log into Olympus by issuing the following command: `ssh -l <username> login.olym
 Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations) and [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows) for more assistance
 
 ### Select a disease transmission model
-
+Please refer to [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows) for more assistance
 
 ### Run LSDTM
 Instructions on how to run LSTDM
