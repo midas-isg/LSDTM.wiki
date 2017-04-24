@@ -22,7 +22,7 @@ Log into Olympus by issuing the following command: `ssh -l <username> login.olym
 Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations) for a list of available `SPEW 1.2.0` populations
 
 ### Select a disease transmission model
-Please refer to [Workflows on Olympus](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows) for more assistance
+[Currently, only FRED is available](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows)
 
 ### Run LSDTM
 #### To run the lsdtm script via command-line enter: `/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p <synthetic_population_ID> -o <output_directory>`
