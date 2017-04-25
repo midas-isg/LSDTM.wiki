@@ -1,7 +1,7 @@
 ## Overview
 LSDTM is a workflow for running location-specific disease transmission models on the Olympus supercomputer.  The workflow takes a synthetic ecosystem file for a specific location as input and runs a disease transmission model using the provided population.
 
-At the time of this writing, the LSDTM workflow supports [Synthia-formatted synthetic populations](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats), and the [FRED](https://github.com/midas-isg/FRED/tree/SPEW-compatible) disease transmission model.  We plan to support the [PHIL](https://github.com/linktophil) in the near future.
+At the time of this writing, the LSDTM workflow supports [Synthia-formatted synthetic populations](https://github.com/midas-isg/data-format-repository/wiki/Synthia-File-Formats), and the [FRED](https://github.com/midas-isg/FRED/tree/SPEW-compatible) disease transmission model.  We plan to support the [PHIL](https://github.com/linktophil) disease transmission model in the near future.
 
 ## Executing the Workflow on Olympus
 _Pre-requisite:
