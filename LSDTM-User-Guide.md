@@ -56,7 +56,7 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
     * Note the <job ID> (`<ID>.pbs.olympus.psc.edu`) that is returned from submitting the job
 4. Check to see if LSDTM is running with `qstat | grep <username>`
     * `<ID>.pbs.olympus.psc.edu` will appear if it is still running or waiting to run; it will not appear when LSDTM has finished or terminated
-5. Once the job is done running type `ls germany_output`
+5. Once the job has ended, type `ls germany_output`
     1. `fred_spew2synthia.o<ID>`, `PARAMS`, and `OUT` should appear; otherwise the job is incomplete so double-check with step 4.
         * If `fred_spew2synthia.e<ID>` also appears, it means that an error has occurred while running and LSDTM may not have terminated prematurely. `tail germany_output/fred_spew2synthia.e<ID>` will output the last lines of the error output
     2. `ls germany_output/OUT` should reveal `out1.txt`
