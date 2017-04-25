@@ -60,7 +60,7 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
     1. `fred_spew2synthia.o<ID>`, `PARAMS`, and `OUT` should appear; otherwise the job is incomplete so double-check with step 4.
         * If `fred_spew2synthia.e<ID>` also appears, it means that an error has occurred while running and LSDTM may not have terminated prematurely. `tail germany_output/fred_spew2synthia.e<ID>` will output the last lines of the error output
     2. `ls germany_output/OUT` should reveal `out1.txt`
-        * if err.txt also exists, it means the disease transition model may have run into errors with the input
+        * if `err.txt` also exists, it means the disease transition model may have run into errors with the input
 6. `less germany_output/OUT/out1.txt` will enable the results to be viewed
     * The `j` and `k` keys can be used to scroll through the file, and `q` can be used to quit viewing
 
