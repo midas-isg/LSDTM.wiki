@@ -26,7 +26,7 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
 
 ### Run LSDTM
 #### To run the lsdtm script via command-line enter: `/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p <synthetic_population_ID> -o <output_directory>`
-#### The job ID `\<ID>.pbs.olympus.psc.edu` should return if everything is successful.
+#### The job ID `<ID>.pbs.olympus.psc.edu` should return if everything is successful.
 * `<synthetic_population_ID>` is the ID representing the synthetic population. For a list of `SPEW 1.2.0`-supported populations, please visit [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
 * `<output_directory>` is the path to the directory where the output will be generated
 * [Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference)
