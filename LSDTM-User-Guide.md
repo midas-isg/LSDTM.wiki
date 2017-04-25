@@ -32,7 +32,7 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
 * [Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference)
 
 #### Examples:
-##### Running LSDTM on Germany and writing results to germany_output directory
+##### Running LSDTM on Germany and writing results to the directory 'germany_output'
 1. Run `ssh -l <username> login.olympus.psc.edu` on command-line or SSH client
     * Enter password when prompted by `<username>@olympus.psc.edu's password:`
 2. Find ID for Germany in [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
@@ -46,7 +46,7 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
     2. `ls germany_output/OUT` should reveal `out1.txt`
         * if err.txt also exists, it means the disease transition model may have run into errors with the input
 6. `less germany_output/OUT/out1.txt` will enable the results to be viewed
-        * The `j` and `k` keys can be used to scroll through the file, and `q` can be used to quit viewing
+    * The `j` and `k` keys can be used to scroll through the file, and `q` can be used to quit viewing
 
 
 See also: [A few examples on how to run the workflow on a given population](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples)
