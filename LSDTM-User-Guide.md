@@ -31,7 +31,10 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
 * `<output_directory>` is the path to the directory where the output will be generated
 * [Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference)
 
-
+#### Examples:
+1. Run on Germany
+2. Run on Bolivia
+3. Run on ...
 
 ### Check the status of the workflow
 #### From the command-line enter `qstat | grep <username>` and look for the job ID returned from running LSDTM
@@ -65,7 +68,7 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
 6. `less germany_output/OUT/out1.txt` will enable the results to be viewed
     * The `j` and `k` keys can be used to scroll through the file, and `q` can be used to quit viewing
 
-See also: [A few examples on how to run the workflow on a given population](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples)
+See also: [list of examples for running the workflow using optional parameter flags](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples)
 
 ## [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
 
