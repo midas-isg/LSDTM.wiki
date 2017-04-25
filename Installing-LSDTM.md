@@ -9,4 +9,4 @@ Ensure that `fred/fred-phdl2.12.0-isg1.0` and `fred_populations/spew2synthia-1.2
 3. Run `[path]/LSDTM/lsdtm.sh -p <synthetic_population_ID> -o <output_directory>`
     * `<synthetic_population_ID>` is the population ID obtained from step 2
     * `<output_directory>` is the directory where output will be generated
-    * Visit [Using-LSDTM](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM) for more details
+    * Visit the [Script Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference) for more details
