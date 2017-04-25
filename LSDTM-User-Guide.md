@@ -32,9 +32,11 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
 * [Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference)
 
 #### Examples:
-1. Run on Germany
-2. Run on Bolivia
-3. Run on ...
+* To run LSDTM on India and write to `fred_output/india_output`
+    * `/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output`
+* To run LSDTM on Mongolia and write to the current directory
+    * `/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p spew_1.2.0_mng`
+* Run on ...
 
 ### Check the status of the workflow
 #### From the command-line enter `qstat | grep <username>` and look for the job ID returned from running LSDTM
