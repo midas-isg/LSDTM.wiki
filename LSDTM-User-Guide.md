@@ -47,8 +47,8 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
     * If `out1.txt` has valid content the last few lines can be read with `tail OUT/out1.txt`
     * The entire `out1.txt` file can be perused by entering `less OUT/out1.txt` using the `j` and `k` keys to scroll and `q` to quit
 
-### From start to finish example:
-#### Running LSDTM on Germany and writing results to the directory 'germany_output'
+## From start to finish example:
+### Running LSDTM on Germany and writing results to the directory 'germany_output'
 1. Run `ssh -l <username> login.olympus.psc.edu` on command-line or SSH client
     * Enter password when prompted by `<username>@olympus.psc.edu's password:`
 2. Find ID for Germany in [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
