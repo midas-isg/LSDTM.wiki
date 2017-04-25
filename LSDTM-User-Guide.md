@@ -36,6 +36,7 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
     * `/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p spew_1.2.0_ind -o fred_output/india_output`
 * To run LSDTM on Mongolia and write to the current directory
     * `/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p spew_1.2.0_mng`
+
 For examples of all options available see: [https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples)
 
 ### Check the status of the workflow
