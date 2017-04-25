@@ -31,28 +31,10 @@ Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.co
 * `<output_directory>` is the path to the directory where the output will be generated
 * [Usage Reference](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference)
 
-#### Examples:
-##### Running LSDTM on Germany and writing results to the directory 'germany_output'
-1. Run `ssh -l <username> login.olympus.psc.edu` on command-line or SSH client
-    * Enter password when prompted by `<username>@olympus.psc.edu's password:`
-2. Find ID for Germany in [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
-3. Run `/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p spew_1.2.0_deu -o germany_output`
-    * Note the <job ID> returned (`<ID>.pbs.olympus.psc.edu`)
-4. Check to see if LSDTM is running with `qstat | grep <username>`
-    * `<ID>.pbs.olympus.psc.edu` will appear if it is still running or waiting to run; it will not appear when `LSDTM` has finished or terminated
-5. Once the job is done running type `ls germany_output`
-    1. `fred_spew2synthia.o<ID>`, `PARAMS`, and `OUT` should appear; otherwise the job is incomplete so double-check with step 4.
-        * If `fred_spew2synthia.e<ID>` also appears, it means that an error has occurred while running and LSDTM may not have terminated prematurely. `tail germany_output/fred_spew2synthia.e<ID>` will output the last lines of the error output
-    2. `ls germany_output/OUT` should reveal `out1.txt`
-        * if err.txt also exists, it means the disease transition model may have run into errors with the input
-6. `less germany_output/OUT/out1.txt` will enable the results to be viewed
-    * The `j` and `k` keys can be used to scroll through the file, and `q` can be used to quit viewing
 
-
-See also: [A few examples on how to run the workflow on a given population](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples)
 
 ### Check the status of the workflow
-#### From the command-line enter `qstat | grep <username>` and look for the job ID returned from running `LSDTM`
+#### From the command-line enter `qstat | grep <username>` and look for the job ID returned from running LSDTM
 * If it appears it means the job is still running
 * If it does not appear then the job has either completed or terminated prematurely and the next step will be to [view the results](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#view-the-results-of-the-disease-transmission-model) to learn more
 
@@ -64,6 +46,25 @@ See also: [A few examples on how to run the workflow on a given population](http
 3. Enter `ls -al OUT` to check for `out1.txt` and possibly `err.txt`
     * If `out1.txt` has valid content the last few lines can be read with `tail OUT/out1.txt`
     * The entire `out1.txt` file can be perused by entering `less OUT/out1.txt` using the `j` and `k` keys to scroll and `q` to quit
+
+### Examples:
+#### Running LSDTM on Germany and writing results to the directory 'germany_output'
+1. Run `ssh -l <username> login.olympus.psc.edu` on command-line or SSH client
+    * Enter password when prompted by `<username>@olympus.psc.edu's password:`
+2. Find ID for Germany in [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
+3. Run `/mnt/lustre0/data/shared_group_data/syneco/spew2synthia/scripts/lsdtm.sh -p spew_1.2.0_deu -o germany_output`
+    * Note the <job ID> returned (`<ID>.pbs.olympus.psc.edu`)
+4. Check to see if LSDTM is running with `qstat | grep <username>`
+    * `<ID>.pbs.olympus.psc.edu` will appear if it is still running or waiting to run; it will not appear when LSDTM has finished or terminated
+5. Once the job is done running type `ls germany_output`
+    1. `fred_spew2synthia.o<ID>`, `PARAMS`, and `OUT` should appear; otherwise the job is incomplete so double-check with step 4.
+        * If `fred_spew2synthia.e<ID>` also appears, it means that an error has occurred while running and LSDTM may not have terminated prematurely. `tail germany_output/fred_spew2synthia.e<ID>` will output the last lines of the error output
+    2. `ls germany_output/OUT` should reveal `out1.txt`
+        * if err.txt also exists, it means the disease transition model may have run into errors with the input
+6. `less germany_output/OUT/out1.txt` will enable the results to be viewed
+    * The `j` and `k` keys can be used to scroll through the file, and `q` can be used to quit viewing
+
+See also: [A few examples on how to run the workflow on a given population](https://github.com/midas-isg/LSDTM/wiki/Script-Usage-Reference#examples)
 
 ## [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
 
