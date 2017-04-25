@@ -14,3 +14,5 @@
     * [(US-Only) Convenience Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#us-only-convenience-flags)
 * [Other Flags](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#other-flags)
 * [Examples](https://github.com/midas-isg/LSDTM/wiki/Using-LSDTM#examples) -->
+
+[Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
