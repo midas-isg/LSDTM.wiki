@@ -49,7 +49,7 @@ For examples of all options available see: [https://github.com/midas-isg/LSDTM/w
 1. From the command-line `cd` into the output directory that was designated when running LSDTM
 2. Check for the existence of `fred_spew2synthia.o<ID>` (generated upon completion) and also the `OUT` directory by running `ls`
     * If `fred_spew2synthia.e<ID>` also exists it could mean that `FRED` failed; run `tail fred_spew2synthia.e<job ID>` to view the last few lines of the error file
-3. Enter `ls -al OUT` to check for `out1.txt` and possibly `err.txt`
+3. Enter `ls -al OUT` to check for `out1.txt` and possibly `err1.txt`
     * If `out1.txt` has valid content the last few lines can be read with `tail OUT/out1.txt`
     * The entire `out1.txt` file can be perused by entering `less OUT/out1.txt` using the `j` and `k` keys to scroll and `q` to quit
 
@@ -67,7 +67,7 @@ For examples of all options available see: [https://github.com/midas-isg/LSDTM/w
         * If `fred_spew2synthia.e<ID>` also appears, it means that an error has occurred while running and LSDTM may not have terminated prematurely. `tail germany_output/fred_spew2synthia.e<ID>` will output the last lines of the error output
     2. `ls germany_output/OUT` should reveal `out1.txt`
         * If `err.txt` also exists, it means the disease transmission model may have run into errors with the input
-            1. Run `tail germany_output/OUT/err.txt` to view the last lines of the error file
+            1. Run `tail germany_output/OUT/err1.txt` to view the last lines of the error file
 6. `less germany_output/OUT/out1.txt` will enable the results to be viewed
     * The `j` and `k` keys can be used to scroll through the file, and `q` can be used to quit viewing
 
