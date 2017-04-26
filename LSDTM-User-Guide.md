@@ -18,10 +18,10 @@ To use the LSDTM workflow you must have an account on the Olympus Supercomputer.
 ### Logging into Olympus
 Log into Olympus by issuing the following command: `ssh -l <username> login.olympus.psc.edu`
 
-### Select a synthetic population
+### Decide on a synthetic population
 Please refer to [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations) for a list of available `SPEW 1.2.0` populations
 
-### Select a disease transmission model
+### Decide on a disease transmission model
 [Currently, only FRED is available](http://betaweb.rods.pitt.edu/digital-commons-dev/main#workflows)
 
 ### Run LSDTM
