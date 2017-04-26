@@ -76,7 +76,7 @@ See also: [list of examples for running the workflow using optional parameter fl
 ## [Appendix A: Available SPEW 1.2.0 Populations](https://github.com/midas-isg/LSDTM/wiki/Appendix-A:-Available-SPEW-1.2.0-Populations)
 
 ## License
-LSTDM is released under the _[Apache 2.0](https://raw.githubusercontent.com/midas-isg/LSDTM/master/LICENSE)_ license.
+LSTDM is released under the _[Apache 2.0](https://raw.githubusercontent.com/midas-isg/LSDTM/master/LICENSE)_ license
 
 ## Contact
 [isg-feedback@list.pitt.edu](mailto:isg-feedback@list.pitt.edu)
