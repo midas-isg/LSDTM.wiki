@@ -62,7 +62,7 @@
 |spain|spew_1.2.0_esp|
 |sudan|spew_1.2.0_sdn|
 |switzerland|spew_1.2.0_che|
-|tanzania, united republic of|spew_1.2.0_tza|
+|tanzania|spew_1.2.0_tza|
 |thailand|spew_1.2.0_tha|
 |turkey|spew_1.2.0_tur|
 |uganda|spew_1.2.0_uga|
