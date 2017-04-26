@@ -79,7 +79,7 @@ See also: [list of examples for running the workflow using optional parameter fl
 LSTDM is released under the _[Apache 2.0](https://raw.githubusercontent.com/midas-isg/LSDTM/master/LICENSE)_ license.
 
 ## Contact
-[ISG-Feedback](isg-feedback@list.pitt.edu)
+[ISG-Feedback](mailto:isg-feedback@list.pitt.edu)
 
 ## Copyright
 
