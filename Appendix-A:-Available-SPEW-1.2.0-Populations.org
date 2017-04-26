@@ -5,7 +5,7 @@
 |austria|spew_1.2.0_aut|
 |bangladesh|spew_1.2.0_bgd|
 |belarus|spew_1.2.0_blr|
-|bolivia (plurinational state of)|spew_1.2.0_bol|
+|bolivia|spew_1.2.0_bol|
 |brazil|spew_1.2.0_bra|
 |burkina faso|spew_1.2.0_bfa|
 |cambodia|spew_1.2.0_khm|
@@ -69,6 +69,6 @@
 |ukraine|spew_1.2.0_ukr|
 |united states of america|spew_1.2.0_usa|
 |uruguay|spew_1.2.0_ury|
-|venezuela (bolivarian republic of)|spew_1.2.0_ven|
+|venezuela|spew_1.2.0_ven|
 |viet nam|spew_1.2.0_vnm|
 |zambia|spew_1.2.0_zmb|
