@@ -8,8 +8,8 @@ _Pre-requisite:
 To use the LSDTM workflow you must have an account on the Olympus Supercomputer.  To request an account, visit the following link: [Olympus Account Request](http://www.epimodels.org/drupal/?q=node/480)._
 
 1. [Log into Olympus](#login)
-1. [Select a synthetic population](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#select-a-synthetic-population)
-1. [Select a disease transmission model](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#select-a-disease-transmission-model)
+1. [Decide on a synthetic population]()
+1. [Decide on a disease transmission model]()
 1. [Run LSTDM](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#run-lsdtm)
 1. [Check the status of the workflow](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#check-the-status-of-the-workflow)
 1. [View the results of the disease transmission model](https://github.com/midas-isg/LSDTM/wiki/LSDTM-User-Guide#view-the-results-of-the-disease-transmission-model)
@@ -79,6 +79,7 @@ See also: [list of examples for running the workflow using optional parameter fl
 LSTDM is released under the _[Apache 2.0](https://raw.githubusercontent.com/midas-isg/LSDTM/master/LICENSE)_ license.
 
 ## Contact
+[ISG-Feedback](isg-feedback@list.pitt.edu)
 
 ## Copyright
 
